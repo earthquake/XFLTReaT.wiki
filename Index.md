@@ -33,7 +33,7 @@ You can help in a few ways by doing one of the following things:
 * Join the development and take some responsibilities in the project
 * Help spreading the word about the tool. Better coverage could help on development as well
 * Donate some crypto currencies to the following addresses:
-  * **Bitcoin**: 1JKBkCEexmNH9qptHCYJNZqa9ki9W78T5r
-  * **Litecoin**: LYJLvmuSdTq6jMkkGK18hPscTRnXxQraGd
-  * **Ethereum**: 0x8fd9Bc3A9c64229aD479eDB29B4097Dd15F61059
-  * **Dash**: XpMeFGu4Lo6ddzmzmfxirh5jXfXG3ojTvy
+  * **Bitcoin**: `1JKBkCEexmNH9qptHCYJNZqa9ki9W78T5r`
+  * **Litecoin**: `LYJLvmuSdTq6jMkkGK18hPscTRnXxQraGd`
+  * **Ethereum**: `0x8fd9Bc3A9c64229aD479eDB29B4097Dd15F61059`
+  * **Dash**: `XpMeFGu4Lo6ddzmzmfxirh5jXfXG3ojTvy`
