@@ -4,7 +4,7 @@ Every module has to support three different modes:
 * Client
 * Server
 
-To read about the functionality of the modes, please read this article!!LINK!!.
+To read about the functionality of the modes, please read this article: [The Framework](https://github.com/earthquake/XFLTReaT/wiki/The-framework).
 
 At the moment these are the implemented transport modules:
 * [TCP Generic](https://github.com/earthquake/XFLTReaT/wiki/TCP-Generic-module)
