@@ -91,6 +91,7 @@ key = Y0u_mu5t,b3.stup1d-T0_Us3.Th1s_4s_4,K3y
 **This one is dangerous to enable.** Provides no authentication at all. Anybody can connect to the server without knowing any secrets.
 
 #### saltedsha512
+By default this is the one enabled. A key must be specified (longer the better) which will be used for the authentication. When the client connects to the server, it generates a salt and concatenates to the key. The salted key will be hashed by SHA-512 and the hash (+salt) will be sent to the server. If the server's key matches, the authentication was successful.
 
 # Encryption settings
 Encryption is on the roadmap will be introduced early 2018 hopefully. Therefore no encryption settings are present in the framework at the moment.
