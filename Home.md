@@ -22,11 +22,11 @@ It is not yet production grade, edge cases (and not that edge cases) are might n
 
 ## Pages
 Please find the following pages below to start:
-* The framework
+* [The framework](https://github.com/earthquake/XFLTReaT/wiki/The-Framework)
 * [Installation](https://github.com/earthquake/XFLTReaT/wiki/Installation)
 * [Configuration](https://github.com/earthquake/XFLTReaT/wiki/Configuration)
 * [Operating System support](https://github.com/earthquake/XFLTReaT/wiki/Operating-System-support)
-* Transport modules
+* [Transport modules](https://github.com/earthquake/XFLTReaT/wiki/Transport-modules)
 * Authentication modules
 * Encryption modules
 * Development
