@@ -1,4 +1,4 @@
-# Installation
+## Installation
 In case you have already installed Python 2.7 and pip and of course cloned the appropriate branch to your computer, then it is kind of easy to set up the tool. There are a few more steps, but do not worry at all.
 
 > If you would like to use the SCTP module in the framework, you need to install the SCTP library. On a Debian based Linux, run the following command:  
@@ -7,7 +7,7 @@ In case you have already installed Python 2.7 and pip and of course cloned the a
 Then install the requirements with pip:  
 `# pip install -r requirements.txt`
 
-# Setup
+## Setup
 ### Server side
 Enable IP forwarding as root by using either:  
 `# sysctl -w net.ipv4.ip_forward=1`  
@@ -25,6 +25,6 @@ In client mode, there is not much to configure on the operating system, but the 
 After you have done the configuration below as well, you need to start the framework as **root** in client mode as follows:  
 `# python xfltreat.py`
 
-# Configuration
+## Configuration
 
 To configure the transport, encryption and authentication modules read the [Configuration](https://github.com/earthquake/XFLTReaT/wiki/Configuration) article.
