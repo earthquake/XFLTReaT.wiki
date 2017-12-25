@@ -36,7 +36,8 @@ Your server's hostname/domain name should be stated here. Some modules use this 
 #### serverif
 > default: xfl0  
 
-Name of the interface on the server side. By leaving it to the default, it is almost sure that it will not collide with any other tools.
+Name of the interface on the server side. By leaving it to the default, it is almost sure that it will not collide with any other tools.  
+Please note that this setting is **Linux specific**
 
 #### serverip
 > default: 10.9.0.1  
@@ -56,7 +57,8 @@ By default the tool binds on all interfaces. If you want to bind to a specific i
 #### clientif
 > default: xfl0  
 
-Same thing as the _serverif_, but on the client side. It does not have to match with the server, this is just an alias for the interface.
+Same thing as the _serverif_, but on the client side. It does not have to match with the server, this is just an alias for the interface.  
+Please note that this setting is **Linux specific**
 
 #### clientip
 > default: 10.9.0.101  
@@ -102,6 +104,14 @@ TBD
 ```
 
 # Transport module settings
+Every transport module is a bit different. The settings needs to be configured depend on the specific module, so each transport module has its own section in the configuration.  
+To find out how to configure that specific [Transport module](https://github.com/earthquake/XFLTReaT/wiki/Transport-modules) that you are looking for please find the list of module here: [Transport modules](https://github.com/earthquake/XFLTReaT/wiki/Transport-modules)
 
+Example configuration for the _TCP Generic_ section:
+```
+[TCP_generic]
+enabled = yes
+serverport = 1337
+```
 
 See the Transport Module configuration 
