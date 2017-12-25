@@ -22,7 +22,7 @@ serverip = 10.9.0.1
 servernetmask = 24
 serverbind = 0.0.0.0
 
-# SERVER configs, does not really need to be modified
+# CLIENT configs, does not really need to be modified
 clientif = xfl0
 clientip = 10.9.0.101
 clientnetmask = 24
