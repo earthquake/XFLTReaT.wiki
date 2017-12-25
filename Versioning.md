@@ -19,5 +19,7 @@ If you want to develop for the framework, you MUST use this branch and please ma
 This branch will be merged into the **master** branch whenever it gets into a state that is stable and good enough to release.
 
 ### to get it the *next-version* branch
-`# git clone https://github.com/earthquake/XFLTReaT`
-`# git checkout next-version`
+```
+# git clone https://github.com/earthquake/XFLTReaT
+# git checkout next-version
+```
