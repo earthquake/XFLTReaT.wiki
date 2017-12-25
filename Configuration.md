@@ -11,7 +11,7 @@ The _Global_ settings section consists several settings that is needed for the f
 Most of the default settings does not really need to be modified. **If you know what you are doing, please adjust the settings, otherwise just state your server's IP and hostname below**.
 
 
-Example configuration for the Global section:
+Example configuration for the _Global_ section:
 ```[Global]
 remoteserverip = 54.76.113.73
 remoteserverhost = PUT_YOUR_SERVER_HOSTNAME_HERE
@@ -80,7 +80,12 @@ The two authentication module that is done at the moment:
 * noauth
 * saltedsha512
 
-
+Example configuration for the _Authentication_ section:
+```
+[Authentication]
+module = saltedsha512
+key = Y0u_mu5t,b3.stup1d-T0_Us3.Th1s_4s_4,K3y
+```
 
 #### noauth
 **This one is dangerous to enable.** Provides no authentication at all. Anybody can connect to the server without knowing any secrets.
@@ -89,6 +94,11 @@ The two authentication module that is done at the moment:
 
 # Encryption settings
 Encryption is on the roadmap will be introduced early 2018 hopefully. Therefore no encryption settings are present in the framework at the moment.
+
+Example configuration for the _Encryption_ section:
+```
+TBD
+```
 
 # Transport module settings
 
