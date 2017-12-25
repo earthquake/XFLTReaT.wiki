@@ -6,7 +6,7 @@ The versioning of the framework is pretty simple. The are two branches:
 This is a somewhat stable beta with all the basic modules ([TCP](https://github.com/earthquake/XFLTReaT/wiki/TCP-module), [UDP](https://github.com/earthquake/XFLTReaT/wiki/UDP-module), [ICMP](https://github.com/earthquake/XFLTReaT/wiki/ICMP-module), [SOCKS](https://github.com/earthquake/XFLTReaT/wiki/SOCKS-Proxy-module), [HTTP CONNECT Proxy support](https://github.com/earthquake/XFLTReaT/wiki/HTTP-CONNECT-Proxy-support)).
 If you just want to taste the framework with no extra functionality, you should use this. Otherwise please use the **next-version** branch (see below)
 
-### to get it the *master* branch
+### to get the *master* branch
 `# git clone https://github.com/earthquake/XFLTReaT`
 
 
@@ -18,7 +18,7 @@ If you want to develop for the framework, you MUST use this branch and please ma
 
 This branch will be merged into the **master** branch whenever it gets into a state that is stable and good enough to release.
 
-### to get it the *next-version* branch
+### to get the *next-version* branch
 ```
 # git clone https://github.com/earthquake/XFLTReaT
 # git checkout next-version
