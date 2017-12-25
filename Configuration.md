@@ -75,8 +75,20 @@ Most network interface's MTU is 1500 by default. We are tunnelling data over tho
 Please note that some of the modules are doing fragmentation, so it will have no or very little effect on those modules.
 
 # Authentication settings
+There is a basic Authentication module support in the framework that supports 2-step authentication only (not to confuse with two-factor authentication). This will be improved later.
+The two authentication module that is done at the moment:
+* noauth
+* saltedsha512
+
+
+
+#### noauth
+**This one is dangerous to enable.** Provides no authentication at all. Anybody can connect to the server without knowing any secrets.
+
+#### saltedsha512
 
 # Encryption settings
+Encryption is on the roadmap will be introduced early 2018 hopefully. Therefore no encryption settings are present in the framework at the moment.
 
 # Transport module settings
 
