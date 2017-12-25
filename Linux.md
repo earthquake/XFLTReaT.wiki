@@ -23,7 +23,7 @@ After you have done the configuration below as well, you need to start the frame
 ### Client side
 In client mode, there is not much to configure on the operating system, but the configuration file (_xfltreat.conf_) should match the configuration of the server side (module ports, authentication/encryption key etc.).
 After you have done the configuration below as well, you need to start the framework as **root** in client mode as follows:  
-`# python xfltreat.py`
+`# python xfltreat.py --client`
 
 ## Configuration
 
