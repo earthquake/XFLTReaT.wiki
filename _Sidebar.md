@@ -1,6 +1,6 @@
 ###  XFLTReaT wiki pages
 
 
-* [Introduction](https://github.com/earthquake/XFLTReaT/wiki/Introduction) - introduction to XFLTReaT
+* [Main](https://github.com/earthquake/XFLTReaT/wiki/Main) - introduction to XFLTReaT
 * [Installation](https://github.com/earthquake/XFLTReaT/wiki/Installation) - How to install the tool
-* [Modules](https://github.com/earthquake/XFLTReaT/wiki/Modules) - Explanation of modules
+* [Transport modules](https://github.com/earthquake/XFLTReaT/wiki/Transport-modules) - Explanation of transport modules
