@@ -26,7 +26,7 @@ Please find the following pages below to start:
 * [Installation](https://github.com/earthquake/XFLTReaT/wiki/Installation)
 * [Configuration](https://github.com/earthquake/XFLTReaT/wiki/Configuration)
 * [Operating System support](https://github.com/earthquake/XFLTReaT/wiki/Operating-System-support)
-* Transportation modules
+* Transport modules
 * Authentication modules
 * Encryption modules
 * Development
