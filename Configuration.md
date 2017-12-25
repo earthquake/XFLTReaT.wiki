@@ -113,5 +113,3 @@ Example configuration for the _TCP Generic_ section:
 enabled = yes
 serverport = 1337
 ```
-
-See the Transport Module configuration 
