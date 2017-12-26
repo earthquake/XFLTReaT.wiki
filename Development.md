@@ -1,1 +1,12 @@
-https://github.com/earthquake/XFLTReaT/wiki/Development
+Well done. You have clicked well, you must be interested in the development.
+
+## Development Guidelines
+Before you start to do any development for the framework, please read through carefully and follow the [development guidelines](https://github.com/earthquake/XFLTReaT/wiki/Development-Guidelines).
+
+## Understanding the framework
+
+blabla
+
+## Packet Selector
+
+## etc
