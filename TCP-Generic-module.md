@@ -14,6 +14,18 @@ Common examples: 22, 80, 443, 465, 8080
 
 > Hint: nmap portquiz.net
 
+## Configuration
+```
+[TCP_generic]
+enabled = yes
+serverport = 1337
+```
+### enabled
+The value of this attribute is either _yes_ or _no_. If it was set to _yes_, then the module will be initiated when the framework is started.
+
+### serverport
+The port that will be used by the module. By default it is tcp/1337.
+
 ## Firewall rules on the server
 
 Allow incoming TCP connections to the port that was configured the config file.
