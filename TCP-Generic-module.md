@@ -4,7 +4,7 @@
 ## Introduction
 
 This is one of the most basic transport modules in the framework and probably the easiest to understand.  
-The client connects to the server over TCP and establishes a connection. All IP packets that were sent to the network will be captured and rerouted to this TCP channel. The server receives the IP packets, and forwards it to the original destination.
+The client connects to the server over TCP and establishes a connection. All IP packets that were sent to the network on the client side will be captured and rerouted to this TCP channel. The server receives the IP packets, and forwards it to the original destination.
 
 TCP is a stateful protocol, so each and every connection will be handled in a new thread. If the connection dies, for example the client disconnects then the thread dies with it as well. The main thread listens on the port and waits for future connections.
 
