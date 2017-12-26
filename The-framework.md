@@ -17,8 +17,8 @@ There is nothing new about tunnelling, there are and were loads of tools on the 
 This project aims to change the landscape of tunnelling, by developing a framework that fixes these issues.
 
 ## Framework
-By aiming to change this, XFLTReaT works as a framework. It supports multiple protocols (not just only one) and unifies the interface for all tunnelling modules. It is possible to create new tunnel modules for protocols with ease.  
-The framework makes it easier for everybody who wants to do tunnelling, because:
+By aiming to change this XFLTReaT works as a framework. It supports multiple protocols (not just only one) and unifies the interface for all tunnelling modules. It is possible to create new tunnel modules for protocols with ease.  
+Also the framework makes tunnelling easier for everybody, because:
 * It is easy to install and configure (still a basic understanding is needed)
 * The dependencies are kept low
 * Unified tunnelling interface is developed for creating modules
@@ -32,15 +32,23 @@ The framework makes it easier for everybody who wants to do tunnelling, because:
 ## Modes of operation
 
 ### Server
-default mode, --server btw, runs all the modules enabled
+By not specifying any arguments when running the framework it will start in server mode. The server mode runs all the modules that were enabled in the configuration as a server, so it binds on a port or socket and waits for incoming packets/connections. When the client connects it rewrites and forwards the IP packets to the original destination.
+
 ### Check
---check, connects to the server on each enabled modules, sends challenge, receives results, red or green
+If the --check argument is specified the framework does the following things on all enabled modules:
+* generates a challenge (not a mathematical hard one)
+* sends it to the server encapsulated in the selected protocol
+* waits for the server response on the same protocol
+If the server responded and the challenge's solution is right, it means that the protocol might can be used for exchanging data (green line), so it might be capable to do tunnelling. In case there was no answer or the solution was wrong, that protocol is filtered or modified (red line).  
+
+This feature comes handy when the client connects to a new network and needs to find a way to tunnel data. It makes the process a lot easier than crafting ICMP/TCP/DNS/etc. packets by hand.
+
 ### Client
---client, only one module MUST be enabled. Creates a tunnel over the enabled protocol.
+When --client argument is specified, **only one module MUST be enabled in the configuration**. That enabled module will be used to create a tunnel over the protocol. If connection worked, all data will be routed over that channel instead of using the default route.
 
 ## Unified modul interface
-Under development, see development article. Creates a skeleton for modules that is used by the framework.
-Variants: RDP, SSL, OOB
+Reading the [Development](https://github.com/earthquake/XFLTReaT/wiki/Development) section on the Wiki helps to understand this topic in depth, but in a nutshell the framework requires a module format that needs to be used when a new module is developed. This format consists predefined methods and attribute names that must be in the module. These methods will be called and the attributes will be interpreted by the framework.  
+The format should cover the differences between different tunnelling types like stateless and stateful, when a different channel is used to send and receive, etc.
 
 ## One interface to rule them all
-it is good because easier to handle as an admin. elegant, clever.
+Installing different tunnelling tools would mean multiple network interfaces. These interfaces have to be set up, routing and firewalls need to be adjusted according these. XFLTReaT changes this, even if multiple different tunnels are in use in the same time, it uses only one. It makes the administration less, only one firewall rule needs to be added.
