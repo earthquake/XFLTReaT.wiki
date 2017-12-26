@@ -29,7 +29,7 @@ Please find the following pages below to start:
 * [Transport modules](https://github.com/earthquake/XFLTReaT/wiki/Transport-modules)
 * Authentication modules
 * Encryption modules
-* Development
+* [Development](https://github.com/earthquake/XFLTReaT/wiki/Development)
 
 ## Community support
 
