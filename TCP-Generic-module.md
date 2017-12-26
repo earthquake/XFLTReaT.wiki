@@ -1,1 +1,3 @@
-TCP Generic module
+> Base protocol: TCP
+> Type: Stateful
+
