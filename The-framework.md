@@ -6,7 +6,7 @@ The tool is built on the client-server architecture, so at least two computers a
 
 ## What's new about this
 
-There is nothing new about tunnelling, there are and were loads of tools on the Internet that can be used, but exactly this was the issue. Each and every tool was designed to do tunnelling over a specific protocol and that it is. In every cases there were some issues like:
+There is nothing new about tunnelling, there are and were loads of tools on the Internet that can be used, but exactly this was the issue. Each and every tool was designed to do only one thing: tunnelling over a specific protocol and that it is. In every cases there were some issues like:
 * **No** Portability
 * **No** Modularity
 * **No** Automation
@@ -23,7 +23,7 @@ Also the framework makes tunnelling easier for everybody, because:
 * The dependencies are kept low
 * Unified tunnelling interface is developed for creating modules
 * Uses only one interface for all traffic
-* Handles multiple client
+* Handles multiple clients
 * Modular authentication support (needs some improvements)
 * Modular encryption support (will be introduced later)
 * Python based and OOP
@@ -32,23 +32,23 @@ Also the framework makes tunnelling easier for everybody, because:
 ## Modes of operation
 
 ### Server
-By not specifying any arguments when running the framework it will start in server mode. The server mode runs all the modules that were enabled in the configuration as a server, so it binds on a port or socket and waits for incoming packets/connections. When the client connects it rewrites and forwards the IP packets to the original destination.
+By not specifying any (or specifying the _--server_) arguments when running the framework it will start in server mode. The server mode runs all the modules that were enabled in the configuration, so it binds on a port or on a socket and waits for incoming packets/connections. When the client connects, the received IP packets will be rewritten and forwarded to the original destination.
 
 ### Check
-If the --check argument is specified the framework does the following things on all enabled modules:
+If the _--check_ argument is specified the framework does the following things on all enabled modules:
 * generates a challenge (not a mathematical hard one)
-* sends it to the server encapsulated in the selected protocol
+* sends it to the server (encapsulated in the selected protocol)
 * waits for the server response on the same protocol
-If the server responded and the challenge's solution is right, it means that the protocol might can be used for exchanging data (green line), so it might be capable to do tunnelling. In case there was no answer or the solution was wrong, that protocol is filtered or modified (red line).  
+If the server responded and the challenge's solution is right, it means that the protocol might can be used for exchanging data (green line), so it might be capable to do tunnelling. In case there was no answer or the solution was wrong, then that protocol is filtered or modified (red line).  
 
 This feature comes handy when the client connects to a new network and needs to find a way to tunnel data. It makes the process a lot easier than crafting ICMP/TCP/DNS/etc. packets by hand.
 
 ### Client
-When --client argument is specified, **only one module MUST be enabled in the configuration**. That enabled module will be used to create a tunnel over the protocol. If connection worked, all data will be routed over that channel instead of using the default route.
+When _--client_ argument is specified, **only one module MUST be enabled in the configuration**. That enabled module will be used to create a tunnel over the protocol. If connection was made, all data will be routed over that channel instead of using the default route.
 
 ## Unified modul interface
 Reading the [Development](https://github.com/earthquake/XFLTReaT/wiki/Development) section on the Wiki helps to understand this topic in depth, but in a nutshell the framework requires a module format that needs to be used when a new module is developed. This format consists predefined methods and attribute names that must be in the module. These methods will be called and the attributes will be interpreted by the framework.  
 The format should cover the differences between different tunnelling types like stateless and stateful, when a different channel is used to send and receive, etc.
 
 ## One interface to rule them all
-Installing different tunnelling tools would mean multiple network interfaces. These interfaces have to be set up, routing and firewalls need to be adjusted according these. XFLTReaT changes this, even if multiple different tunnels are in use in the same time, it uses only one. It makes the administration less, only one firewall rule needs to be added.
+Installing different tunnelling tools would mean multiple network interfaces. These interfaces have to be set up, routing and firewalls need to be adjusted according these. XFLTReaT changes this, even if multiple different tunnels are in use in the same time, it uses only one. It reduces the administration overhead, only one firewall rule needs to be added.
