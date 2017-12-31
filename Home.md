@@ -7,7 +7,7 @@ This is just one thing of many things that was missing from the Internet. If you
 ## TL;DR
 
 If you want to: 
-* get unrestricted Internet access from a restricted network
+* get unrestricted Internet access from restricted networks
 * exfiltrate data over a noisy side channel
 * use a custom protocol to tunnel data
 * etc.
@@ -18,7 +18,7 @@ Then this could be your ultimate tool.
 
 The tool is a proof of concept, Python 2.7, ugly code etc. If this upsets you, please move along do not waste your time on this.  
 
-It is not yet production grade, edge cases (and not that edge cases) are might not handled very well. There can be vulnerabilities in the code that has not been fixed. In case you manage to identify any, please contact me in private or create an issue on the Github page.
+It is not yet production grade, edge cases (and not that edge cases) are might not handled very well. There can be vulnerabilities in the code that has not been fixed yet. In case you manage to identify any, please contact me in private or create an issue on the Github page.
 
 ## Pages
 Please find the following pages below to start:
