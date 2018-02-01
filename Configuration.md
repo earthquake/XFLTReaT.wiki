@@ -1,14 +1,14 @@
-The configuration of the framework is very easy, there are different sections of the configuration that needs to be handled in a different manner:
+The configuration of the framework is very easy. There are different sections of the configuration that needs to be handled in a different manner:
 * Global settings
 * Authentication settings
 * Encryption settings
 * Transport module settings
 
-All these sections serve a different purpose in the framework's life, but it is almost self explanatory.
+All these sections serve a different purpose in the framework's life, but it is almost self-explanatory.
 
 # Global settings
-The _Global_ settings section consists several settings that is needed for the framework itself. This is used to set up the client and server mode, and the address of the the server.  
-Most of the default settings does not really need to be modified. **If you know what you are doing, please adjust the settings, otherwise just state your server's IP and hostname below**.
+The _Global_ settings section consists several settings that are needed for the framework itself. This is used to set up the client and server mode, and the address of the server.  
+Most of the default settings do not really need to be modified. **If you know what you are doing, please adjust the settings, otherwise just state your server's IP and hostname below**.
 
 
 Example configuration for the _Global_ section:
