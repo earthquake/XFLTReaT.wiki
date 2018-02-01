@@ -1,12 +1,12 @@
 ## Introduction
 
-This project is an open-source Python based tunnelling framework that helps you create a tunnel between two (or more) computers on different channels/protocols. Although the name of the project correlates with the word "exfiltrate", the framework is more about tunnelling than exfiltration. The main use-case for it is to create a full Internet Protocol v4 (IPv4) based tunnel between the end points that can be used as a communication channel to send IP packets back and forth.  
+This project is an open-source Python based tunnelling framework that helps you to create a tunnel between two (or more) computers on different channels/protocols. Although the name of the project correlates with the word "exfiltrate", the framework is more about tunnelling than exfiltration. The main use-case for it is to create a full Internet Protocol v4 (IPv4) based tunnel between the end points, that can be used as a communication channel to send IP packets back and forth.  
 
-The tool is built on the client-server architecture, so at least two computers are needed to set up the environment. The server side can offer different protocols that can be used for tunnelling. The client chooses a protocol that is offered by the server and available on the client network (for example: allowed on the firewall or not restricted by an active network device), and attempts to create a communication channel or tunnel with the server. If the process succeed, the specified protocol will be used to tunnel data over the network.
+The tool is built on the client-server architecture, so at least two computers are needed to set up the environment. The server side can offer different protocols that can be used for tunnelling. The client chooses a protocol that is offered by the server and available on the client network (for example: allowed on the firewall or not restricted by an active network device), and attempts to create a communication channel or tunnel with the server. If the process succeeds, the specified protocol will be used to tunnel data over the network.
 
 ## What's new about this
 
-There is nothing new about tunnelling, there are and were loads of tools on the Internet that can be used, but exactly this was the problem. Each and every tool was designed to do only one thing, to do tunnelling over a specific protocol and that it is. In every cases there were some issues like:
+There is nothing new about tunnelling, there are and were loads of tools on the Internet that can be used, but exactly this was the problem. Each and every tool was designed to do only one thing: to do tunnelling over a specific protocol and that it is. In majority of the cases there were some issues like:
 * **No** Portability
 * **No** Modularity
 * **No** Automation
@@ -17,7 +17,7 @@ There is nothing new about tunnelling, there are and were loads of tools on the 
 This project aims to change the landscape of tunnelling, by developing a framework that fixes these issues.
 
 ## Framework
-By aiming to change this XFLTReaT works as a framework. It supports multiple protocols (not just only one) and unifies the interface for all tunnelling modules. It is possible to create new tunnel modules for protocols with ease.  
+By aiming to change this, XFLTReaT works as a framework. It supports multiple protocols (not just only one) and unifies the interface for all tunnelling modules. It is possible to create new tunnel modules for protocols with ease.  
 Also the framework makes tunnelling easier for everybody, because:
 * It is easy to install and configure (still a basic understanding is needed)
 * The dependencies are kept low
@@ -32,7 +32,7 @@ Also the framework makes tunnelling easier for everybody, because:
 ## Modes of operation
 
 ### Server
-By not specifying any (or specifying the _--server_) arguments when running the framework it will start in server mode. The server mode runs all the modules that were enabled in the configuration, so it binds on a port or on a socket and waits for incoming connections. When the client connects, the received IP packets will be rewritten and forwarded to the original destination.
+By not specifying any (or specifying the _--server_) arguments when running the framework, it will start in server mode. The server mode runs all the modules that were enabled in the configuration, so it binds on a port or on a socket and waits for incoming connections. When the client connects, the received IP packets will be rewritten and forwarded to the original destination.
 
 ### Check
 If the _--check_ argument is specified the framework does the following things on all enabled modules:
