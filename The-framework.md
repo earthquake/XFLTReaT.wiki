@@ -39,7 +39,8 @@ If the _--check_ argument is specified the framework does the following things o
 * generates a challenge (not a mathematical hard one)
 * sends it to the server (encapsulated in the selected protocol)
 * waits for the server response on the same protocol
-If the server responded and the challenge's solution is right, it means that the protocol could be used for exchanging data (green line), so it might be capable to do tunnelling. In case there was no answer or the solution was wrong, then that protocol is filtered or altered (red line).  
+
+If the server responded and the challenge's solution is right, it means that the protocol could be used for exchanging data (green line), so it might be capable to do tunnelling. In case there was no answer or the solution was wrong, the protocol is filtered or altered (red line).  
 
 This feature comes handy when the client connects to a new network and needs to find a way to tunnel data. It makes the process a lot easier than crafting ICMP/TCP/DNS/etc packets by hand.
 
@@ -47,8 +48,8 @@ This feature comes handy when the client connects to a new network and needs to 
 When _--client_ argument is specified, **only one module MUST be enabled in the configuration**. That enabled module will be used to create a tunnel over the protocol. If connection was made, all data will be routed over that channel instead of using the default route.
 
 ## Unified modul interface
-Reading the [Development](https://github.com/earthquake/XFLTReaT/wiki/Development) section on the Wiki helps to understand this topic in depth, but in a nutshell the framework requires a module format that needs to be used when a new module is developed. This format consists predefined methods and attributs that must be in the module. These methods will be called and the attributes will be interpreted by the framework.  
+Reading the [Development](https://github.com/earthquake/XFLTReaT/wiki/Development) section on the Wiki helps to understand this topic in depth. In a nutshell the framework requires a module format that needs to be used when a new module is developed. This format consists of predefined methods and attributes that must be in the module. These methods will be called and the attributes will be interpreted by the framework.  
 The format should cover the differences between tunnelling types like stateless and stateful, or when a different channel is used to send and receive, etc.
 
 ## One interface to rule them all
-Installing different tunnelling tools would mean multiple network interfaces. These interfaces have to be set up, routing and firewalls need to be adjusted according these. XFLTReaT changes this, even if multiple different tunnels are in use in the same time, it uses only one. It reduces the administration overhead, only one firewall rule needs to be added.
+Installing different tunnelling tools would mean multiple network interfaces. These interfaces have to be set up, routing and firewalls need to be adjusted according to these. XFLTReaT changes this, even if multiple different tunnels are in use in the same time, it uses only one. It reduces the administration overhead, only one firewall rule needs to be added.
