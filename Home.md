@@ -33,7 +33,7 @@ Please find the following pages below to start:
 
 ## Community support
 
-You can help in a few ways by doing one of the following things:
+You can help by doing one of the following things:
 * Join the development and take some responsibilities in the project
 * Help spreading the word about the tool. Better coverage could help on development as well
 * Donate some crypto currencies to the following addresses:
