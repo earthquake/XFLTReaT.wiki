@@ -1,6 +1,6 @@
 All pull requests, commits and issues submitted through Github or any other channel are appreciated. Although it makes it easier if you could follow the guidelines below to make sure that quality code is produced.
 
-* At the moment the framework is written in Python 2.7, please respect this decision or port the whole stuff to 3.0 before you start to do any changes.
+* At the moment the framework is written in Python 2.7, please respect this decision or port the whole stuff to 3.x before you start to do any changes.
 * All commits should be written in Python 2.7
 * Comments and explanations should be used frequently to make it easier to understand your code
 * It must be well structured by using tabulators instead of spaces
