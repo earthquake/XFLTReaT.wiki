@@ -5,7 +5,7 @@ In case you have already installed Python 2.7 and pip and of course cloned the a
 > `# apt-get install libsctp-dev`
 
 Then install the requirements with pip:  
-`# pip install -r requirements.txt`
+`# pip install -r requirements_linux.txt`
 
 ## Setup
 ### Server side
