@@ -5,7 +5,7 @@ MacOS X 10.7 and higher versions natively support _utun_ devices. There is no ne
 In case you have already installed Python 2.7, pip of course cloned the appropriate branch to your computer, then it is kind of easy to set up the tool. There are a few more steps, but do not worry at all.
 
 Install the requirements with pip:  
-`# pip install -r requirements.txt`
+`# pip install -r requirements_mac.txt`
 
 ## Setup
 ### Server side
