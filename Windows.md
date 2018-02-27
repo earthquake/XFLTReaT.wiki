@@ -49,18 +49,9 @@ To configure the transport, encryption and authentication modules read the [Conf
 
 ## Errors
 Unfortunately sometimes pip does not install the packages properly. In case there is an error about loading DLLs, like this:
-```
-Traceback (most recent call last):
-  File ".\xfltreat.py", line 322, in <module>
-    xfltreat.run(sys.argv[1:])
-  File ".\xfltreat.py", line 214, in run
-    interface = Interface()
-  File "Y:\xfltreat\interface.py", line 67, in __init__
-    OSFP_table[os_type][0]()
-  File "Y:\xfltreat\interface.py", line 473, in win_init
-    import win32file
-ImportError: DLL load failed: The specified module could not be found.
-```
+
+`ImportError: DLL load failed: The specified module could not be found.`
+
 Then the solution is to call the post install script:
 
 `python scripts\pywin32_postinstall.py -install`
