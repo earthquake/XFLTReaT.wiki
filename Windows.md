@@ -18,15 +18,15 @@ And finally install OpenVPN's TAP Driver (Tap-Windows NDIS 6) that can be downlo
 Enable IP forwarding as Administrator:  
 `reg add HKLM\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters /t REG_DWORD /v IPEnableRouter /d 1 /f`
 
-Next, the NAT'ing have to be set up. This has to be done differently, depending on whether you are using Windows or Windows Servers:
-#### Windows
+Next, the NAT'ing have to be set up in the following way (this works both on Windows and Windows Server):
 * Set _Routing and Remote Access_ service's Startup type to Automatic
 * Start the _Routing and Remote Access_ service
 * Go to the Network Adapter Settings
 * Select the interface that has Internet access and will be used for routing packets (usually Ethernet)
 * Right click, Properties, Sharing tab, and check the "Allow other network users to connect through this computer's Internet connection"
 * Make sure that the interface have proper settings, the original IP address, the DNS is working and the computer still has Internet access
-#### Windows Server
+
+In case you have you have your Routing role installed or you fancy to install that on your Windows Server, you can follow these steps as well:
 * Add _Routing_ role under Remote Services (this will install a lot other things like IIS)
 * Go to _Administrative Tools_ and select _Routing and Remote Access_
 * Right click on your server's name in the list on the left, select _Configure and Enable Routing and Remote Access_
