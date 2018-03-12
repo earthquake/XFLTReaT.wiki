@@ -26,7 +26,7 @@ Next, the NAT'ing have to be set up in the following way (this works both on Win
 * Right click, Properties, Sharing tab, and check the "Allow other network users to connect through this computer's Internet connection"
 * Make sure that the interface have proper settings, the original IP address, the DNS is working and the computer still has Internet access
 
-In case you have you have your Routing role installed or you fancy to install that on your Windows Server, you can follow these steps as well:
+In case you have you have your Routing role installed or you fancy to install that on your Windows Server, you can follow these steps as well (but having done the above this is not necessary):
 * Add _Routing_ role under Remote Services (this will install a lot other things like IIS)
 * Go to _Administrative Tools_ and select _Routing and Remote Access_
 * Right click on your server's name in the list on the left, select _Configure and Enable Routing and Remote Access_
