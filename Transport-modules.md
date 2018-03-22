@@ -15,7 +15,7 @@ At the moment these are the implemented transport modules:
 * [DNS PoC](https://github.com/earthquake/XFLTReaT/wiki/DNS-module)
 * [WebSocket](https://github.com/earthquake/XFLTReaT/wiki/WebSocket-module)
 * [SCTP](https://github.com/earthquake/XFLTReaT/wiki/SCTP-module)
-* [DNS](https://github.com/earthquake/XFLTReaT/wiki/DNS-module)
+* [RDP](https://github.com/earthquake/XFLTReaT/wiki/RDP-module)
 
 The support matrix for the transport modules and the corresponding operating systems:  
 
