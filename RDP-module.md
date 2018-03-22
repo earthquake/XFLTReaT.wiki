@@ -13,6 +13,17 @@ Let's say that there are two networks (A and B) that are fully segregated but th
 
 Mainly penetration testers had the problem of testing over jump boxes. Testing over Linux or other kind of Unices are easy if SSH is in use because the ports can be forwarded, but that is not possible with an out-of-the-box Window server that has only Remote Desktop or Terminal Services enabled. By using the [Universal Dynamic Virtual Channel connector](https://github.com/earthquake/UniversalDVC) and the framework's RDP module, it is possible to bridge the two networks. 
 
+It comes extremely handy when it is used with the _--split_ argument in client mode. In this case only those IPs will be routed over the RDP that are specified in the *scope.txt* file.
+
+Steps:
+* [Install UDVC on the client](https://github.com/earthquake/UniversalDVC)
+* [Configure UDVC](https://github.com/earthquake/UniversalDVC) on the client if you want to change the default config
+* Connect to the RDP with the UDVC configured and running
+* [Install the required driver and tools on the server](https://github.com/earthquake/XFLTReaT/wiki/Windows)
+* [Enable forwarding on the server](https://github.com/earthquake/XFLTReaT/wiki/Windows)
+* [Run the framework on the server in server mode (only RDP enabled)](https://github.com/earthquake/XFLTReaT/wiki/RDP-module)
+* [Connect to the client's machine with the TCP Generic module](https://github.com/earthquake/XFLTReaT/wiki/TCP-Generic-module)
+
 > Hint: there is no hint for this, you either know what you are doing or not :)
 
 ## Configuration
