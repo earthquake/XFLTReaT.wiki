@@ -27,6 +27,8 @@ clientif = xfl0
 clientip = 10.9.0.101
 clientnetmask = 24
 mtu = 1350
+
+scope = scope.txt
 ```
 
 #### remoteserverip
@@ -75,6 +77,14 @@ Make sure you keep this netmask value as the same as the servernetmask otherwise
 
 Most network interface's MTU is 1500 by default. We are tunnelling data over those interfaces, so there will be an overhead. 150 bytes for this overhead are more than enough. If you would like to pimp it up, it is up to you.
 Please note that some of the modules are doing fragmentation, so it will have no or very little effect on those modules.
+
+#### scope
+> default: scope.txt
+
+In split tunnelling mode the framework read the file specified in this option. This file should contain a list of IP addresses or ranges of IP addresses that is needed to be accessed over the tunnel. This is very useful, when only a handful of IPs needs to be routed. The following formats can be used in the file:
+* Specifying a single IP: 192.168.0.1
+* Specifying a small range of IP addresses: 192.168.0.1-200
+* Specifying a full range of IP addresses: 192.168.0.1/24
 
 # Authentication settings
 There is a basic Authentication module support in the framework that supports 2-step authentication only (not to confuse with two-factor authentication). This will be improved later.
