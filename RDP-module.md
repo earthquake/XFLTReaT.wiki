@@ -9,9 +9,9 @@ It is possible to create virtual channels inside an active Remote Desktop sessio
 
 ## When to use
 
-Let's say that there are two networks (A and B) that are fully segregated but there is only one box that can access both. To connect to a server which is on the network B from network A, the jump box needs to be used.
+Let's say that there are two networks (A and B) that are fully segregated but there is only one box that can access both. To connect from network A to a server which is on the network B the jump box needs to be used.
 
-Mainly penetration testers had the problem of testing over jump boxes. Testing over Linux or other kind of Unices are easy if SSH is in use because the ports can be forwarded, but that is not possible with an out-of-the-box Window server that has only Remote Desktop or Terminal Services enabled. By using the [Universal Dynamic Virtual Channel connector](https://github.com/earthquake/UniversalDVC) and the framework's RDP module, it is possible to bridge the two networks. 
+Mainly penetration testers had the problem of testing over jump boxes. Testing over Linux or other kind of Unices are easy if SSH is in use because the ports can be forwarded, but that is not possible with an out-of-the-box Windows server that has only Remote Desktop or Terminal Services enabled. By using the [Universal Dynamic Virtual Channel connector](https://github.com/earthquake/UniversalDVC) and the framework's RDP module, it is possible to bridge the two networks. 
 
 It comes extremely handy when it is used with the _--split_ argument in client mode. In this case only those IPs will be routed over the RDP that are specified in the *scope.txt* file.
 
