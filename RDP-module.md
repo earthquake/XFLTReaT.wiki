@@ -29,7 +29,7 @@ Steps:
 ## Configuration
 **IMPORTANT:** On the server side you need to install the OpenVPN's TAP-Windows NDIS 6 driver, Python, the requirements and DO NOT FORGET to set the forwarding mode. This is all explained in the [Installation](https://github.com/earthquake/XFLTReaT/wiki/Windows)'s page.
 
-On the client side, please use the [Universal Dynamic Virtual Channel connector](https://github.com/earthquake/UniversalDVC) and configure it accordingly. All info can be found on the Github page.
+On the client side, please use the [Universal Dynamic Virtual Channel connector](https://github.com/earthquake/UniversalDVC) and configure it accordingly. All necessary information can be found on the Github page.
 ```
 [RDP]
 enabled = no
