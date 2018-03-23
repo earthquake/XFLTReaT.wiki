@@ -48,7 +48,7 @@ The port that will be used by the module. By default it is tcp/31337.
 
 ### priority
 This is the priority of the opened data channel. It can be configured to one of the following:
-* real - real priority for data transmission, it will get the highest priority over all other things. It might influence how the desktop can be controlled, it can make the connection a bit laggy when big amount of data is transferred (this is the default value).
+* real - real priority for data transmission, it will get the highest priority over all other things. It might influence how the desktop can be controlled, it can make the connection a bit laggy while big amount of data is being transferred (this is the default value).
 * high - high priority
 * medium - medium priority
 * low - low priority
