@@ -5,6 +5,7 @@ Before you start to do any development for the framework, please read through ca
 
 ## Understanding the framework
 
+As we know, the best documentation is always the source.
 blabla
 
 ## Packet Selector
