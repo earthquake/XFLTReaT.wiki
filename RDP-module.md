@@ -24,7 +24,7 @@ Steps:
 * [Run the framework on the server in server mode (only RDP enabled)](https://github.com/earthquake/XFLTReaT/wiki/RDP-module)
 * [Connect to the client's machine with the TCP Generic module](https://github.com/earthquake/XFLTReaT/wiki/TCP-Generic-module)
 
-> Hint: Disable encryption for this module (set [Encryption](https://github.com/earthquake/XFLTReaT/wiki/Encryption-modules) to none). First of all RDP is already encrypted there is no need to waste bytes and resources for the encryption, secondly the throughput of this module is quite low.
+> Hint: Disable encryption for this module (set [Encryption](https://github.com/earthquake/XFLTReaT/wiki/Encryption-modules) to none). First of all RDP is already encrypted there is no need to waste bytes and resources for the encryption. Secondly the throughput of this module is quite low, saving bytes and processing power could help you pimp up the speed.
 
 ## Configuration
 **IMPORTANT:** On the server side you need to install the OpenVPN's TAP-Windows NDIS 6 driver, Python, the requirements and DO NOT FORGET to set the forwarding mode. This is all explained in the [Installation](https://github.com/earthquake/XFLTReaT/wiki/Windows)'s page.
