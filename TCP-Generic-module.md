@@ -11,7 +11,7 @@ TCP is a stateful protocol, so each and every connection will be handled in a ne
 
 ## When to use
 The client's network allows only some specific ports to use directly without filtering or intercepting it.  
-Common examples: 22, 80, 443, 465, 8080
+Common port examples: 22, 80, 443, 465, 8080
 
 > Hint: nmap portquiz.net
 
