@@ -7,9 +7,9 @@ This part of the framework is really delicate and should be transparent for the 
 Having said that all modules should be robust, have a low overhead, based on a stream cipher and ideally use Elliptic-curve Diffie-Hellman for key exchange and a symmetric algorithm to encrypt.
 
 At the moment only three encryption modules (two really) are supported:
-* (None)[https://github.com/earthquake/XFLTReaT/wiki/None-encryption-module] - provides no encryption
-* (Basic)[https://github.com/earthquake/XFLTReaT/wiki/Basic-encryption-module] - the default - provides reasonable security
-* (Advanced)[https://github.com/earthquake/XFLTReaT/wiki/Advanced-encryption-module] - provides the best security
+* [None](https://github.com/earthquake/XFLTReaT/wiki/None-encryption-module) - provides no encryption
+* [Basic](https://github.com/earthquake/XFLTReaT/wiki/Basic-encryption-module) - the default - provides reasonable security
+* [Advanced](https://github.com/earthquake/XFLTReaT/wiki/Advanced-encryption-module) - provides the best security
 
 ### Measurement
 50mbps net 
