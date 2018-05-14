@@ -20,10 +20,9 @@ then set up iptables to do the NAT'ing for you (do not forget to change your IP 
 After you have done the configuration below as well, you need to start the framework as **root** in server mode as follows:  
 `# python xfltreat.py`
 
-> This might be hacky, on CentOS iptables must be installed.
-> `# yum install iptables-services`
-> `# systemctl start iptables`
-> `# apt-get install libsctp-dev`
+> This might be hacky, on CentOS iptables must be installed.  
+> `# yum install iptables-services`  
+> `# systemctl start iptables`  
 
 ### Client side
 In client mode, there is not much to configure on the operating system, but the configuration file (_xfltreat.conf_) should match the configuration of the server side (module ports, authentication/encryption key etc.).
