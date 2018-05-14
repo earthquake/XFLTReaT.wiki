@@ -9,7 +9,7 @@ Windows does not have any default TAP/TUN devices, so we need to use the OpenVPN
 In case you have already installed Python 2.7, pip and of course cloned the appropriate branch to your computer, then it is kind of easy to set up the tool. There are a few more steps, but do not worry at all.
 
 Then install the requirements with pip:  
-`# pip install -r requirements_win.txt`
+`# pip install -r misc/requirements_win.txt`
 
 And finally install OpenVPN's TAP Driver (Tap-Windows NDIS 6) that can be downloaded from here: [OpenVPN TAP-Windows](https://openvpn.net/index.php/open-source/downloads.html)
 
