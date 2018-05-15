@@ -11,7 +11,26 @@ At the moment only three encryption modules (two really) are supported:
 * [Basic](https://github.com/earthquake/XFLTReaT/wiki/Basic-encryption-module) - the default - provides reasonable security
 * [Advanced](https://github.com/earthquake/XFLTReaT/wiki/Advanced-encryption-module) - provides the best security
 
-### Measurement
-50mbps net 
-none - 5.75MB/s - 30% CPU util
-basic - 3.5MB/s - 70% CPU util
+### Performance penalty
+Not surprisingly every extra functionality comes with a performance penalty. Encryption is a heavy stuff, it is quite CPU intense so the throughput will be decreased as well.  
+
+**Before the wrong conclusion is made from the following example, the measurement was done by using the TCP module. Although the advance encryption module gives better security and its results are better, unfortunately it has an overhead, which makes it less desirable for low bandwidth modules like DNS.**  
+
+The following measurement cannot be considered as accurate values, but it gives an idea about the utilization and throughput during using the tool in different ways:
+
+* Without the tool
+  * Downstream bandwidth: 54.63 Mbps
+  * Upstream bandwidth: 3.03 Mbps
+  * CPU Util: N/A
+* Using the tool without encryption ([none](https://github.com/earthquake/XFLTReaT/wiki/None-encryption-module) module)
+  * Downstream bandwidth: 51.55 Mbps
+  * Upstream bandwidth: 2.90 Mbps
+  * CPU Util: 17%
+* Using the tool with encryption ([basic](https://github.com/earthquake/XFLTReaT/wiki/Basic-encryption-module) module)
+  * Downstream bandwidth: 33.90 Mbps
+  * Upstream bandwidth: 2.86 Mbps
+  * CPU Util: 35%
+* Using the tool with encryption ([advanced](https://github.com/earthquake/XFLTReaT/wiki/Advanced-encryption-module) module)
+  * Downstream bandwidth: 42.19 Mbps
+  * Upstream bandwidth: 2.81 Mbps
+  * CPU Util: 35%
