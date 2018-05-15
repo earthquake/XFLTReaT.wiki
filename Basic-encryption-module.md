@@ -1,7 +1,7 @@
-> Security level: Good level of encryption
-> Type: Symmetric
-> Cipher: Stream cipher - ChaCha??
-> Key Exchange: ephemeral ECDH
+> Security level: Good level of encryption  
+> Type: Symmetric  
+> Cipher: Stream cipher - ChaCha??  
+> Key Exchange: ephemeral ECDH  
 
 ## Introduction
 
