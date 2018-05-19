@@ -13,8 +13,8 @@ If the fingerprint stored in the file does not match with the server's fingerpri
 
 If the fingerprint matched the stored hash value then a second key exchange will happen with randomly generated EC keys. From this key exchange the shared key is derived which will be the symmetric key for the encryption.  
 
-
 ## When to use
+Feel free to use this module whenever you like, but please note that in some cases (for example with the DNS module) it could make the communication fail. Because of the overhead an empty message would be at least 28bytes, which is a luxury in some edge cases, for example when you can only send 50 bytes.
 
 ## Configuration
 ```
