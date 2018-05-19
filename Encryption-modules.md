@@ -34,3 +34,10 @@ The following measurement cannot be considered as accurate values, but it gives 
   * Downstream bandwidth: 42.19 Mbps
   * Upstream bandwidth: 2.81 Mbps
   * CPU Util: 35%
+
+### Errors
+In some cases an older version of the cryptography package is already installed for Python. If that version is older than the 2.0 then it could fail with the following error:  
+`AttributeError: 'module' object has no attribute 'ChaCha20'`  
+
+If this happens, it means that the package needs to be upgraded. The following command could fix the issue:  
+`# pip install --upgrade cryptography`
