@@ -19,4 +19,4 @@ At the moment these are the implemented transport modules:
 
 The support matrix for the transport modules and the corresponding operating systems:  
 
-![Support matrix](http://xfltreat.info/wiki/xfl-support.png?2)
+![Support matrix](http://xfltreat.info/wiki/xfl-support.png?3)
