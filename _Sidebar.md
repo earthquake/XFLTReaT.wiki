@@ -9,4 +9,5 @@
 * [Transport modules](https://github.com/earthquake/XFLTReaT/wiki/Transport-modules) - Explanation of the transport modules
 * [Authentication modules](https://github.com/earthquake/XFLTReaT/wiki/Authentication-modules) - Explanation of the authentication modules
 * [Encryption modules](https://github.com/earthquake/XFLTReaT/wiki/Encryption-modules) - Explanation of the encryption modules
+* [Use Cases](https://github.com/earthquake/XFLTReaT/wiki/Use-cases) - Examples use cases
 * [Development](https://github.com/earthquake/XFLTReaT/wiki/Development) - How to develop for the framework
