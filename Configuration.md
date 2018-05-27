@@ -86,6 +86,12 @@ In split tunnelling mode the framework read the file specified in this option. T
 * Specifying a small range of IP addresses: 192.168.0.1-200
 * Specifying a full range of IP addresses: 192.168.0.1/24
 
+#### overriderouter
+> default: N/A
+
+In some cases it is possible that we need to override the default router setting. With this optional value it is possible to change the routing table from the configuration in advance without issuing commands.  
+See this use case: [Unix jumpbox with SSH access](https://github.com/earthquake/XFLTReaT/wiki/Unix-jumpbox-with-SSH-access)
+
 # Authentication settings
 There is a basic Authentication module support in the framework that supports 2-step authentication only (not to confuse with two-factor authentication). This will be improved later.
 The two authentication module that is done at the moment:
