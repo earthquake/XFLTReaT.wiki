@@ -24,8 +24,8 @@ Also the framework makes tunnelling easier for everybody, because:
 * Unified tunnelling interface is developed for creating modules
 * Uses only one interface for all traffic
 * Handles multiple clients
-* Modular authentication support (needs some improvements)
-* Modular encryption support (will be introduced later)
+* Modular authentication support
+* Modular encryption support
 * Python based and OOP
 * Check functionality to map out the network (see below)
 
@@ -48,6 +48,49 @@ This feature comes handy when the client connects to a new network and needs to 
 When _--client_ argument is specified, **only one module MUST be enabled in the configuration**. That enabled module will be used to create a tunnel over the protocol. If connection was made, all data will be routed over that channel instead of using the default route.  
 
 In case if the _--split_ argument is specified along the _--client_ then the split tunnel mode will be used. In this mode NOT all traffic will be sent over the tunnel, only those packets that are sent to IPs that are explicitly listed in the scope.txt (or in the file that was specified in the configuration under the [Global] section's scope option).
+
+## Command line arguments
+The tool comes with a number of arguments that can modify behaviour of the tool. Three of these are already listed above (server, client and check).
+
+### Help
+> Argument: -h or --help
+
+Prints out the help menu that lists and explains all the arguments.
+
+### Config
+> Argument: --config=config.file
+
+By default the framework uses the xfltreat.conf file, but an alternate configuration can be set with this.
+
+### Split tunnelling
+> Argument: --split
+
+This option enables the split tunnelling functionality. If this was enabled then the framework does not change the default gateway, but adds specific routes for IPs/IP ranges that can be found in the scope file, which is by default the _misc/scope.txt_, but can be modified in the configuration.
+
+### Ignoring missing dependencies
+> Argument: --ignore-dependencies
+
+In certain cases it is not possible or hard to install Python modules, and we still want to use the basic functionality of the framework. If no encryption needed or the SCTP module will not be in use, then by running the framework with this option will ignore the warnings and run. This could introduce some unwanted effects, like raised exceptions. Only those should use this option who are capable handling the issues caused by this.
+
+### Verbose mode
+> Argument: --verbose=2
+
+There are three verbosity levels (0, 1, 2). The **default** is **0**, which suppresses all the output and only prints that is really necessary. The level **1** is the **verbose mode**, where slightly more information is printed and the level **2** is the **debug mode** where all packet related information is printed.
+
+### Server
+> Argument: NONE or -s or --server
+
+Default mode, see above. 
+
+### Client
+> Argument: -c or --client
+
+See above.
+
+### Check
+> Argument: --check
+
+See above.
 
 ## Unified modul interface
 Reading the [Development](https://github.com/earthquake/XFLTReaT/wiki/Development) section on the Wiki helps to understand this topic in depth. In a nutshell the framework requires a module format that needs to be used when a new module is developed. This format consists of predefined methods and attributes that must be in the module. These methods will be called and the attributes will be interpreted by the framework.  
