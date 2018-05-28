@@ -11,7 +11,7 @@ In this example we have:
 * a few other virtual machines on the penetration testers machine - Nessus, etc. (192.168.200.x)
 
 ## First steps
-It is advised to use the local forward option when we log into the server via SSH. That way we will have a listener on the specified port listening on the localhost only. This is considered by secure, because the port will be available from the server only.  
+It is advised to use the local forward option when we log into the server via SSH. That way we will have a listener on the specified port bound to the localhost only. This is considered by secure, because the port will be available from the client only.  
 > ssh user@jumpserver -L1337:127.0.0.1:1337
 
 After we logged in to the box and elevated our privileges to root, the framework (and Python of course) need to be installed and configured. A detailed walkthrough can be found here: [Configuring Linux](https://github.com/earthquake/XFLTReaT/wiki/Linux).  
@@ -39,7 +39,7 @@ The server will use the TCP module which will listen on the 127.0.0.1/localhost 
 The most important option here is the *overriderouter*, which overrides the route change and will set this IP as the gateway to the jumpbox. This value always needs to be the accessible IP of the jumpbox.  
 
 ## Execution
-If the SSH port forward was set up properly and the XFLTReaT server is running on the jump box, then by using the same configuration on the penetration tester's machine, it should be able to connect to the server. Packets are forwarded only if the iptables rule and the ip_forward sysctl value was set on the jump box.  
+If the SSH port forward was set up properly and the XFLTReaT server is running on the jump box, then by using the same configuration on the penetration tester's machine, it should be able to connect to the server. Packets are forwarded only if the iptables rule and the ip_forward sysctl value were set on the jump box.  
 Now all IPs and services in the segregated network should be accessible from the penetration tester's machine.
 
 ## Using Nessus and other tools
@@ -54,6 +54,6 @@ On the Nessus or other virtual machines, the default route should be replaced wi
 `# route del default`  
 `# route add default gw 192.168.200.20`  
 
-Nessus will route everything through the client machine, which is routing everything through the bridge via the SSH to the segregated network.
+Nessus will route everything through the client machine, which will route everything through the bridge via the SSH to the segregated network.
 
 > Hint: because the bridge is NAT'd, it is highly advised to execute port scans from the jump box and do all other testing from the penetration tester machine (client).
