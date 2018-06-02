@@ -6,6 +6,7 @@
 
 The ICMP transport module uses type 0 and 8 ICMP packets to transmit data. These packet types are well-known packets, from the ping utility.
 The client sends a type 8 ICMP (echo/ping request) message with a payload that consists an IP packet and then the server responses with a type 0 ICMP (echo/ping response) message with a payload. One of the best property of these message types that the payload can be as big as 65507 bytes (65535-IP&ICMP header), but because of the fragmentation it does not really worth to use more than the MTU.  
+
 This module works just like the [Generic UDP](https://github.com/earthquake/XFLTReaT/wiki/UDP-Generic-module) one, with some additional things. The header of the ICMP packets consists two interesting fields:
 * identifier
 * sequence number
@@ -39,3 +40,7 @@ The value of this attribute is either _yes_ or _no_. If it was set to _yes_, the
 ## Firewall rules on the server
 
 Allow incoming ICMP echo requests (type 8).
+
+## Restrictions
+Only Linux allows to disable ICMP in general or echo ICMP packet processing. Any other operating system will process the packet and if it is an echo request, it will answer to that. The only solution against this is to set up a firewall rule that filters out the packet, and just before that a kernel module (libpcap, WinPcap, Microsoft Network Monitor) captures the soon-to-be-filtered packet.  
+Although this could be implemented in the framework, the return on investment does not look promising. **It is simply recommended to use a Linux server to run this module in server mode.**
