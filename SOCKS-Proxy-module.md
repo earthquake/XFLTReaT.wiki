@@ -8,8 +8,6 @@ SOCKS protocol is widely used by proxies and other network services like SSH. If
 ## When to use
 On networks where the only way to access the internet is a SOCKS proxy or if SSH was used with the _-D_ argument to create a SOCKS proxy, this module could be used. (Do not forget the _overrideproxy=_ configuration attribute when using with SSH on localhost - [overrideproxy](https://github.com/earthquake/XFLTReaT/wiki/Configuration#overriderouter))
 
-> Hint: nmap portquiz.net
-
 ## Configuration
 ```
 [SOCKS]
