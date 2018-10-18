@@ -16,5 +16,6 @@ If you have these installed then select your operating system:
 * [Linux](https://github.com/earthquake/XFLTReaT/wiki/Linux)
 * [MacOS(X)](https://github.com/earthquake/XFLTReaT/wiki/MacOS(X))
 * [Windows](https://github.com/earthquake/XFLTReaT/wiki/Windows)
+* [FreeBSD](https://github.com/earthquake/XFLTReaT/wiki/FreeBSD)
 
 Not on the list? [Make your own pull requests!](https://github.com/earthquake/XFLTReaT/wiki/Development-Guidelines)
