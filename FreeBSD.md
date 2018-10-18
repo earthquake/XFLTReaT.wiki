@@ -24,8 +24,8 @@ rede="{10.9.0.0/24}"
 nat on $ext_if from $rede to any -> ($ext_if)
 ```
 
-And the last step, to enable and run the packet filter:
-`/etc/rc.d/pf start`   
+And the last step, to enable and run the packet filter:  
+`#/etc/rc.d/pf start`   
 
 After you have done the configuration below as well, you need to start the framework as **root** in server mode as follows:  
 `# python xfltreat.py`
