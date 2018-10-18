@@ -4,7 +4,7 @@ In case you have already installed Python 2.7 and pip and of course cloned the a
 Then install the requirements with pip:  
 `# pip install -r misc/requirements_freebsd.txt`
 
-PLEASE BOTE: The cryptography python module comes with a precompiled OpenSSL shared library which is outdated. That does not support any ChaCha20 related encryption which is used in the basic and advanced encryption modules. If you want the encryption modules working, you need to recompile that OpenSSL shared library and make the package use it.
+PLEASE NOTE: The cryptography python module comes with a precompiled OpenSSL shared library, which is outdated. That does not support any ChaCha20 related encryption algorithms, which are used in the basic and advanced encryption modules. If you want the encryption modules working, you need to recompile that OpenSSL shared library and force the package to use it.
 
 ## Setup
 ### Server side
