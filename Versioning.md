@@ -1,6 +1,7 @@
-The versioning of the framework is pretty simple. The are two branches:
+The versioning of the framework is pretty simple. The are three branches:
 * master
 * next-version (recommended)
+* python2.7
 
 # master
 This is a somewhat stable latest release. If you just want to taste the framework with no extra functionality, you should use this. Otherwise please use the **next-version** branch (see below)
@@ -21,3 +22,6 @@ This branch will be merged into the **master** branch whenever it gets into a st
 # git clone https://github.com/earthquake/XFLTReaT
 # git checkout next-version
 ```
+
+# python2.7
+Old-stable version of XFLTReaT, which runs under Python2.7. All development will take place in Python3.x and this branch will not be updated. Use it if it is needed, should run without any issues.
