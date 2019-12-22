@@ -1,4 +1,4 @@
-Please make sure you have **Python v2.7** installed on your operating system and **[pip](https://en.wikipedia.org/wiki/Pip_(package_manager))** does not hurt either.  
+Please make sure you have **Python v3** (Python2.7 for branch python2.7) installed on your operating system and **[pip](https://en.wikipedia.org/wiki/Pip_(package_manager))** does not hurt either.  
 
 Select the suitable branch that you want to use (more information about the branches can be found on the [Versioning](https://github.com/earthquake/XFLTReaT/wiki/Versioning) page) and clone it. The _next-version_ branch is highly recommended, if you want to have all the latest features.
 
