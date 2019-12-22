@@ -1,8 +1,13 @@
 ## Installation
-In case you have already installed Python 2.7 and pip and of course cloned the appropriate branch to your computer, then it is kind of easy to set up the tool. There are a few more steps, but do not worry at all.
+In case you have already installed Python 3 (or 2.7 for branch python2.7) and pip and of course cloned the appropriate branch to your computer, then it is kind of easy to set up the tool. There are a few more steps, but do not worry at all.
 
 > If you would like to use the SCTP module in the framework, you need to install the SCTP library. On a Debian based Linux, run the following command:  
-> `# apt-get install libsctp-dev`
+> `# apt-get install libsctp-dev`  
+> Also this package was not refreshed in the repo, so it is the best to build from source:  
+> `# git clone https://github.com/P1sec/pysctp`  
+> `# cd pysctp`  
+> `# python3 setup.py build`  
+> `# python3 setup.py install`  
 
 Then install the requirements with pip:  
 `# pip install -r misc/requirements_linux.txt`
