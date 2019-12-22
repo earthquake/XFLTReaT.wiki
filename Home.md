@@ -14,12 +14,6 @@ If you want to:
 
 Then this could be your ultimate tool.
 
-## Disclaimer
-
-The tool is a proof of concept, Python 2.7, ugly code etc. If this upsets you, please move along do not waste your time on this.  
-
-It is not yet production grade, edge cases (and not that edge cases) are might not handled very well. There can be vulnerabilities in the code that has not been fixed yet. In case you manage to identify any, please contact me in private or create an issue on the Github page.
-
 ## Pages
 Please find the following pages below to start:
 * [The framework](https://github.com/earthquake/XFLTReaT/wiki/The-Framework)
