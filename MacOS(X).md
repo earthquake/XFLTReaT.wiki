@@ -2,7 +2,7 @@
 MacOS X 10.7 and higher versions natively support _utun_ devices. There is no need for custom tun/tap drivers to be installed for the system. Although there are some lines in to code that were commented out, but it was tested and worked for the older custom driver. From now on if Apple does not changes this the MacOS will support the _utun_ interfaces natively.
 
 ## Installation
-In case you have already installed Python 2.7, pip of course cloned the appropriate branch to your computer, then it is kind of easy to set up the tool. There are a few more steps, but do not worry at all.
+In case you have already installed Python 3 (or 2.7 for branch python2.7) and pip and of course cloned the appropriate branch to your computer, then it is kind of easy to set up the tool. There are a few more steps, but do not worry at all.
 
 Install the requirements with pip:  
 `# pip install -r misc/requirements_mac.txt`
