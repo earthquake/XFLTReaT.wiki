@@ -1,5 +1,5 @@
 ## Installation
-In case you have already installed Python 2.7 and pip and of course cloned the appropriate branch to your computer, then it is kind of easy to set up the tool. There are a few more steps, but do not worry at all.
+In case you have already installed Python 3 (or 2.7 for branch python2.7) and pip and of course cloned the appropriate branch to your computer, then it is kind of easy to set up the tool. There are a few more steps, but do not worry at all.
 
 Then install the requirements with pip:  
 `# pip install -r misc/requirements_freebsd.txt`
