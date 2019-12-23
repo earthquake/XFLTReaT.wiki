@@ -1,1 +1,1 @@
-XFLTReaT 2017-2018 Balazs Bucsay [@xoreipeip](https://twitter.com/xoreipeip)
+XFLTReaT 2017-2020 Balazs Bucsay [@xoreipeip](https://twitter.com/xoreipeip)
